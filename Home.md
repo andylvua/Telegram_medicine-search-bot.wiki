@@ -1,6 +1,6 @@
 ![MSB Wiki Git](https://user-images.githubusercontent.com/93153950/174637259-af71b993-9938-4ad1-808e-4a07098fdc15.png)
 
-# ⚠️ This is the English wersion of the wiki. For the Ukrainian version please head [here]()
+# ⚠️ This is the English version of the wiki. For the Ukrainian version please head [here]()
 ## About
 This bot was developed by a team of student volunteers. Its purpose is to speed up the process of sorting medicines at humanitarian aid sorting points. The bot will help you find the necessary information and a brief drug description via barcode or text search.
 
