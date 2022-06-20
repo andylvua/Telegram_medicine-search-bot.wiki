@@ -12,3 +12,11 @@ We have worked on solving this problem. You can quickly get only the necessary i
 ![Telegram MSB](https://user-images.githubusercontent.com/93153950/174653585-c9899496-0b97-416c-b811-f91358db51ef.png)
 
 > :warning:  There are many technical difficulties. We can not guarantee the 100% stability of this function, so at the moment, it's in beta testing.
+
+## Report system
+If you notice incorrect information, spam, errors, etc. - you can use the report function and complain about this information. The bot will ask you to add a description of the problem, which moderators will consider in the future. 
+> We would like to note that for security reasons, the bot will display a warning message about the information of the drug on which someone filed the complaint if moderators haven’t checked it yet. You can see it in the following screenshots.
+
+![Telegram MSB](https://user-images.githubusercontent.com/93153950/174654357-9d6b1dad-9db6-4cfe-8059-6983efd33298.png)
+
+**Our team of moderators will try to check all complaints as soon as possible and take appropriate action.**
