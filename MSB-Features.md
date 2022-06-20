@@ -15,8 +15,16 @@ We have worked on solving this problem. You can quickly get only the necessary i
 
 ## Report system
 If you notice incorrect information, spam, errors, etc. - you can use the report function and complain about this information. The bot will ask you to add a description of the problem, which moderators will consider in the future. 
-> We would like to note that for security reasons, the bot will display a warning message about the information of the drug on which someone filed the complaint if moderators haven’t checked it yet. You can see it in the following screenshots.
+> We would like to note that for security reasons, the bot will display a warning message about the drug information on which someone filed the complaint if moderators haven't checked it yet. You can see it in the following screenshots.
 
 ![Telegram MSB](https://user-images.githubusercontent.com/93153950/174654357-9d6b1dad-9db6-4cfe-8059-6983efd33298.png)
 
 **Our team of moderators will try to check all complaints as soon as possible and take appropriate action.**
+
+## Feedback system
+
+If you have suggestions on the functionality, complaints about the bot, or want to thank us - you can use the feedback system. We will receive your feedback immediately by e-mail and try to review it as soon as possible. 
+
+![Telegram MSB](https://user-images.githubusercontent.com/93153950/174659563-7b137942-c61a-49e4-9257-0c1502d4ae02.png)
+
+**We hope that such a system will help us better understand users and correct all possible errors in the project.**
